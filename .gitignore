@@ -29,3 +29,5 @@ _ide_helper_models.php
 *.test.php
 *dummy*.php
 /coverage-report
+/cypress/screenshots
+/cypress/videos
