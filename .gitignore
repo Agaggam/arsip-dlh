@@ -31,3 +31,4 @@ _ide_helper_models.php
 /coverage-report
 /cypress/screenshots
 /cypress/videos
+/docs
